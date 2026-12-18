@@ -4,3 +4,4 @@ Year: Second
 Subject: Git
 Experiment 7: Repository History Audit"
 Purpose: View History
+Status: Details added
